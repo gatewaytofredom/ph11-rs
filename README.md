@@ -1,9 +1,9 @@
-# ph11
+# ph11-rs
 
-[![CI](https://github.com/gatewaytofredom/ph11/actions/workflows/ci.yml/badge.svg)](https://github.com/gatewaytofredom/ph11/actions/workflows/ci.yml)
+[![CI](https://github.com/gatewaytofredom/ph11-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/gatewaytofredom/ph11-rs/actions/workflows/ci.yml)
 [![PyPI](https://img.shields.io/pypi/v/ph11-rs.svg)](https://pypi.org/project/ph11-rs/)
 [![Python Versions](https://img.shields.io/pypi/pyversions/ph11-rs.svg)](https://pypi.org/project/ph11-rs/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/gatewaytofredom/ph11/blob/main/LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/gatewaytofredom/ph11-rs/blob/main/LICENSE)
 
 Fast drop-in replacement for `h11` that speeds up HTTP/1.1 request and response parsing and serialization by up to 13.7x.
 

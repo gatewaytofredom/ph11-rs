@@ -37,8 +37,8 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/gatewaytofredom/ph11"
-Repository = "https://github.com/gatewaytofredom/ph11"
+Homepage = "https://github.com/gatewaytofredom/ph11-rs"
+Repository = "https://github.com/gatewaytofredom/ph11-rs"
 
 [tool.maturin]
 python-source = "python"

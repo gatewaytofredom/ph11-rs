@@ -1,0 +1,13 @@
+target/
+dist/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+AGENTS.md
+CLAUDE.md

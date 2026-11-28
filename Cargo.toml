@@ -1,0 +1,18 @@
+[package]
+name = "ph11"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Fast drop-in replacement for h11 HTTP/1.1 protocol parser"
+
+[lib]
+name = "_ph11"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+pyo3 = { version = "0.28", features = ["abi3-py39"] }
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+opt-level = 3

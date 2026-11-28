@@ -1,8 +1,8 @@
 # ph11
 
 [![CI](https://github.com/gatewaytofredom/ph11/actions/workflows/ci.yml/badge.svg)](https://github.com/gatewaytofredom/ph11/actions/workflows/ci.yml)
-[![PyPI](https://img.shields.io/pypi/v/ph11.svg)](https://pypi.org/project/ph11/)
-[![Python Versions](https://img.shields.io/pypi/pyversions/ph11.svg)](https://pypi.org/project/ph11/)
+[![PyPI](https://img.shields.io/pypi/v/ph11-rs.svg)](https://pypi.org/project/ph11-rs/)
+[![Python Versions](https://img.shields.io/pypi/pyversions/ph11-rs.svg)](https://pypi.org/project/ph11-rs/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/gatewaytofredom/ph11/blob/main/LICENSE)
 
 Fast drop-in replacement for `h11` that speeds up HTTP/1.1 request and response parsing and serialization by up to 13.7x.
@@ -10,7 +10,7 @@ Fast drop-in replacement for `h11` that speeds up HTTP/1.1 request and response 
 ## Install
 
 ```bash
-pip install ph11
+pip install ph11-rs
 ```
 
 Prebuilt wheels are included for Linux, macOS, and Windows (Python 3.9+, no Rust toolchain needed).
